@@ -264,7 +264,7 @@ QVariant StripTagsFilter::doFilter(const QVariant &input, const QVariant &argume
 {
     Q_UNUSED(argument)
     Q_UNUSED(autoescape)
-    static QRegularExpression tagRe(QStringLiteral("<[^>]*>"), QRegularExpression::InvertedGreedinessOption);
+    static const QRegularExpression tagRe(QStringLiteral("<[^>]*>"), QRegularExpression::InvertedGreedinessOption);
 
     QString value = getSafeString(input);
     value.remove(tagRe);

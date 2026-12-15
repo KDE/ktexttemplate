@@ -16,6 +16,7 @@ using namespace KTextTemplate;
 
 class RangeNodeFactory : public AbstractNodeFactory
 {
+    Q_OBJECT
 public:
     RangeNodeFactory();
 

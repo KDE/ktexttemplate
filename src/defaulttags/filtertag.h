@@ -16,6 +16,7 @@ using namespace KTextTemplate;
 
 class FilterNodeFactory : public AbstractNodeFactory
 {
+    Q_OBJECT
 public:
     FilterNodeFactory();
 

@@ -16,6 +16,7 @@ using namespace KTextTemplate;
 
 class MediaFinderNodeFactory : public AbstractNodeFactory
 {
+    Q_OBJECT
 public:
     MediaFinderNodeFactory();
 

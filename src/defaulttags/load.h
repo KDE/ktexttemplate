@@ -16,6 +16,7 @@ using namespace KTextTemplate;
 
 class LoadNodeFactory : public AbstractNodeFactory
 {
+    Q_OBJECT
 public:
     LoadNodeFactory();
 

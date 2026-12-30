@@ -13,6 +13,13 @@
 #include "template.h"
 #include "templateloader.h"
 
+#include <QList>
+#include <QObject>
+#include <QSharedPointer>
+#include <QString>
+
+#include <utility>
+
 namespace KTextTemplate
 {
 class TagLibraryInterface;
